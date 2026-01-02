@@ -13,7 +13,7 @@ const Homepage = () => {
             return response.json();
         },
 
-        //staleTime: 10000, // 10 seconds
+        staleTime: 10000, // 10 seconds
         //refetchOnWindowFocus: false, // refetch data on window focus
     })
     return (
